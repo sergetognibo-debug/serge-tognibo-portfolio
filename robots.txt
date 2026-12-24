@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sergetognibo-debug.github.io/serge-tognibo-portfolio/sitemap.xml
